@@ -179,10 +179,6 @@ The function generates several output files in the specified `outPath`:
 ## Visualization
 
 The exported GraphML files can be visualized using:
-
-- [Gephi](https://gephi.org/)
-- [Cytoscape](https://cytoscape.org/)
-- [yEd](https://www.yworks.com/products/yed)
 - Python with NetworkX/Matplotlib
 
 Example visualization in Python:
